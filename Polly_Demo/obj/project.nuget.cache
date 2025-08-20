@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "LueLu7eU8sE=",
+  "success": true,
+  "projectFilePath": "/Users/mmohanraaji/Documents/E/Polly/Polly/Polly_Demo/Polly_Demo.csproj",
+  "expectedPackageFiles": [
+    "/Users/mmohanraaji/.nuget/packages/polly/8.6.2/polly.8.6.2.nupkg.sha512",
+    "/Users/mmohanraaji/.nuget/packages/polly.core/8.6.2/polly.core.8.6.2.nupkg.sha512"
+  ],
+  "logs": []
+}

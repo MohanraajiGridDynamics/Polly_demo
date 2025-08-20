@@ -1,0 +1,59 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Polly_Demo/1.0.0": {
+        "dependencies": {
+          "Polly": "8.6.2"
+        },
+        "runtime": {
+          "Polly_Demo.dll": {}
+        }
+      },
+      "Polly/8.6.2": {
+        "dependencies": {
+          "Polly.Core": "8.6.2"
+        },
+        "runtime": {
+          "lib/net6.0/Polly.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.6.2.4790"
+          }
+        }
+      },
+      "Polly.Core/8.6.2": {
+        "runtime": {
+          "lib/net8.0/Polly.Core.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.6.2.4790"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Polly_Demo/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Polly/8.6.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-+irkpMJQ29+o8+u/SdN+1+AP4rB4TGoKZ6gXhD04dPKG+DX2grvKJ6Z6UAK3vYkSQQcbATt+YPt+ac6/X2wVAA==",
+      "path": "polly/8.6.2",
+      "hashPath": "polly.8.6.2.nupkg.sha512"
+    },
+    "Polly.Core/8.6.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ImAKLH6qVDjj0vzw+QxMYxxT/NhQrHK+sZE4GT5JbIfDBOrMDbE4we3BR6SqUQCJuKdjOKf3smUjxIgOUUfNVw==",
+      "path": "polly.core/8.6.2",
+      "hashPath": "polly.core.8.6.2.nupkg.sha512"
+    }
+  }
+}
